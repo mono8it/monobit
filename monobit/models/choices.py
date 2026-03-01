@@ -32,3 +32,18 @@ class IssueStatusChoices(models.TextChoices):
     RESOLVED = ("resolved", "Resolved")
     IGNORED = ("ignored", "Ignored")
     ARCHIVED = ("archived", "Archived")
+
+
+class JobStatus(models.TextChoices):
+    PENDING = ("pending", "Pending")
+    PROCESSING = ("processing", "Processing")
+    COMPLETED = ("completed", "Completed")
+    FAILED = ("failed", "Failed")
+
+
+class WorkerInstanceStatus(models.TextChoices):
+    STARTING = ("starting", "Starting")
+    RUNNING = ("running", "Running")
+    STOPPING = ("stopping", "Stopping")
+    STOPPED = ("stopped", "Stopped")
+    CRASHED = ("crashed", "Crashed")
